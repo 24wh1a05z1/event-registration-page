@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Event Registration Portal</h1>
+        <p class="subtitle">Register for college events.</p>
+
+        <form id="registrationForm">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="Enter phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email ID</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="event">Select Event</label>
+                <select id="event">
+                    <option>AI Workshop</option>
+                    <option>Hackathon</option>
+                    <option>Coding Contest</option>
+                    <option>Web Development Bootcamp</option>
+                    <option>Project Expo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Date of Event</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+
+        <div id="details">
+            <h2>Registration Details</h2>
+            <p><strong>Name:</strong> <span id="dName"></span></p>
+            <p><strong>Phone:</strong> <span id="dPhone"></span></p>
+            <p><strong>Email:</strong> <span id="dEmail"></span></p>
+            <p><strong>Event:</strong> <span id="dEvent"></span></p>
+            <p><strong>Date:</strong> <span id="dDate"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
